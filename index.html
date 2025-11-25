@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juventus FC - Forza Juve!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #000 0%, #333 100%);
+            color: #fff;
+            overflow-x: hidden;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+        .logo {
+            width: 180px;
+            height: auto;
+            filter: drop-shadow(0 0 10px #fff);
+        }
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://example.com/juventus-stadium.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.1);
+            animation: fadeIn 2s ease-in-out;
+        }
+        .hero h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 3.5em;
+            color: #fff;
+            text-shadow: 2px 2px 8px #000;
+            z-index: 1;
+            position: relative;
+            animation: slideUp 1.5s ease-out;
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin-top: 10px;
+            z-index: 1;
+            position: relative;
+            animation: slideUp 2s ease-out;
+        }
+        .content {
+            padding: 50px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .section {
+            margin-bottom: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            animation: fadeInUp 1s ease-out;
+        }
+        .section:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+        }
+        .section h2 {
+            font-family: 'Oswald', sans-serif;
+            color: #fff;
+            border-bottom: 3px solid #fff;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        .section p {
+            line-height: 1.6;
+            font-weight: 300;
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            text-align: center;
+            padding: 30px;
+            color: #fff;
+            box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.5);
+        }
+        a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: #ccc;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bianconeri! Finno Alla Fine.</h1>
+    </header>
+    
+    <section class="hero">
+        <div>
+            <h1>JUVENTUS</h1>
+            <p>HITAM PUTIH BUKAN WARNA, INI IDENTITAS.</p>
+        </div>
+    </section>
+    
+    <div class="content">
+        <section class="section">
+            <h2>About juventus</h2>
+            <p>Juventus Football Club adalah salah satu klub sepak bola terbesar di Italia dan dunia. Didirikan pada 1897, klub ini telah memenangkan 36 gelar Serie A dan berbagai trofi internasional. Stadion kandangnya adalah Allianz Stadium di Turin, tempat di mana legenda tercipta.</p>
+        </section>
+        
+        <section class="section">
+            <h2>Juve Old Era - The age Of Legends</h2>
+            <p>Bintang datang dan pergi, namun Juventus selalu melahirkan legenda, hingga era modern seperti Cristiano Ronaldo, Paulo Dybala, dan Giorgio Chiellini. Kombinasi kreativitas, teknik tinggi, dan disiplin menjadikan Juventus selalu kompetitif di setiap kompetisi, Tim ini dikenal dengan gaya permainan ofensif dan pertahanan solid, Tapi itu dulu..</p>
+        </section>
+        
+        <section class="section">
+            <h2>Juve New Era - The rise of kenan yildiz</h2>
+            <p>Kenan Yildiz adalah pesepak bola Turki kelahiran 4 Mei 2005. Bergabung dengan Juventus pada 2022 dan cepat menarik perhatian berkat kontrol bola, dribbling mematikan, serta visi bermain yang matang untuk usianya. Banyak pengamat menyebutnya "the next big star" Juventus, penerus para legenda seperti Del Piero dan Paulo Dybala..</p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 25-11-2025. @dhikahfzh_ <a href="https://www.juventus.com">Kunjungi Situs Resmi</a></p>
+    </footer>
+</body>
+</html>
